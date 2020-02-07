@@ -7,6 +7,8 @@
 
 ## Others
 
+Each attempt is characterised by: candidateId, examId, questionNumber, timestamp, and efficacy (ie best or worst) tallied to a candidateAnswer of A,B,C or D.
+
 1. Exam (not questionnaire, test, etc)
 2. Question (not situation)
 3. Answer e.g. `{"best": 0, "worst": 1}`
