@@ -46,5 +46,5 @@ with candidate id encoded in the header and exam id in the URL,
 and the body containing a simple integer 2-tuple
 `{ best, worst }`
 ie
-`{ x, y }`
+`{ best: x, worst: y }`
 where x and y are either 1, 2, 3, or 4 for options a, b, c and d respectively. 
