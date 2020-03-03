@@ -14,7 +14,7 @@ by sending candidate id and exam id to receive
 ``candidate_name: string``
 ``current_question: number``
 and array of exam scenario texts each with 4 option texts:
-```
+```js
 [
   {
     answers: [
