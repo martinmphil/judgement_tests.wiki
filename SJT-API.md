@@ -50,4 +50,4 @@ and the body containing a simple integer 2-tuple
 `{ best, worst }`
 ie
 `{ best: x, worst: y }`
-where x and y are either 1, 2, 3, or 4 for options a, b, c and d respectively. 
+where x and y are either 0, 1, 2 or 3 for options a, b, c and d respectively. 
