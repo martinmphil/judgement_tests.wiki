@@ -16,28 +16,31 @@ The page will GET exam in progress from
 by sending candidate id and exam id to receive
 ``candidate_name: string``
 ``current_question: number``
-and array of exam scenario texts each with 4 option texts:
+and array of exam situation texts each with 4 option texts:
 ```js
+
 [
-  {
-    answers: [
-      "q1_opt_text_A",
-      "q1_opt_text_B",
-      "q1_opt_text_C",
-      "q1_opt_text_D"
-    ],
-    question: "q1_scenario_text"
-  },
-  {
-    answers: [
-      "q2_opt_text_A,
-      "q2_opt_text_B",
-      "q2_opt_text_C",
-      "q2_opt_text_D"
-    ],
-    question: "q2_scenario_text"
-  }
+    {
+      situation: "q1_scenario_text",
+      optionText: [
+        "q1_opt_text_A",
+        "q1_opt_text_B",
+        "q1_opt_text_C",
+        "q1_opt_text_D"
+      ]
+    },
+    {
+      situation: "q2_scenario_text",
+      optionText: [
+        "q2_opt_text_A",
+        "q2_opt_text_B",
+        "q2_opt_text_C",
+        "q2_opt_text_D"
+      ]
+   }
 ]
+
+
 ``` 
 
 This webpage then sets the exam paper, sets question number, and calculates exam length (ie total number of questions). 
