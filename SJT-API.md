@@ -1,12 +1,15 @@
 # Candidate's web app API calls
 
 Candidates answer questions on a webpage that reads candidate id and exam id from email link.
+eg `http://example.com/sjt/{examId}?idToken={candidateToken}`
+
+All requests will have http header `candidate-token` set to `candidateToken`
 
 The page will GET exam in progress from
 
-> sjt-backend/exams/${currentExamNbr}/
+> sjt-backend/exams/${examId}/
 
-> sjt-backend/candidates/current-question/${currentExamNbr}/
+> sjt-backend/candidates/current-question/${examId}/
 
 > sjt-backend/candidates/${userIdToken}/
 
