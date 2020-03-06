@@ -1,0 +1,11 @@
+Dear Becky, Regarding a SJT scenario where the author only scores a 'best' option, but not a 'worst' option - please may I ask an academic question?
+
+Given that looking for employment can feel very stressful, do you think it's ethical to force candidates to pick a 'worst' answer when a prior statistical analysis indicates that nothing distinguishes between the available worst options? That is to say, if a statistical analysis concludes that (from a specified set of options) picking a 'worst' option fails to differentiate between candidates, then might it unnerve a capable participant who is forced to make an impossible choice? Yours, Martin. 
+
+Hi Martin, Interesting question as you're talking about candidate experience. Two things occur to me: one is consistency, having to pick both best and worst for some questions and not for others will lead to confusion for candidates, it's always better to have a consistent way of responding as people are easily confused.
+
+Secondly, when you launch an SJT after only piloting it with internal people in your organisation, you will not really know how effective it is until you have real candidates going through it and joining your organisation; so what happens is you keep monitoring responses, and it may be apparent in future that there is a worst option it just didn't emerge statistically in your test group. So it's useful to capture what they are marking as the worst option as you may change your scoring key once you have that predictive validity (which is typically six months to a year in terms of data gathering).
+
+Sometimes you detect a trend in a question and you may spot adverse impact e.g. all women are getting this right and most men are getting it wrong; so you go back and look at the question content again and you may tweak it or even remove the question if it's too bad. E.g. often questions about flexible working or working long hours can trigger gender differences in what someone things is the 'right' or 'wrong' thing to do because of their own home context they are dealing with. Women will often not say they would work longer hours to get the job done, whereas men are more likely to say that's the best thing to do.
+
+Hope that helps you understand why we ask people to mark a response even if it may not be scored initially.
