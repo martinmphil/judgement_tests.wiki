@@ -71,7 +71,7 @@ scenarios: [
 A `situation` is a string describing a realistic situation requiring judgement that appears within each element of the scenarios array.
 
 ## Judgements
-The `judgements` comprise an array of four strings describing possible responses to a given situation, eg 
+The `judgements` comprise an array of four strings describing four possible responses to a given situation, eg 
 ```js
 judgements: [
   "q1_opt_text_A",
