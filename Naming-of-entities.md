@@ -89,7 +89,7 @@ Authors prescribe ideal candidate responses in a `rubric` as `best: number` and/
 `best` and `worst` keys can hold a value of either 0, 1, 2 or 3 which correlate directly to the judgement option A, B, C or D.
 Any individual judgement option (A, B, C or D) may represent either an ideal best or an ideal worst option, but not both. 
 In the `rubric` array each element must identify an ideal best or an ideal worst judgement, but not necessarily both. 
-The index of each object in the `rubric` array matches the index of the corresponding `scenarios` array in an `exam`.
+The index of each object in the `rubric` array matches the corresponding index of the appropriate `situation` in the `scenarios` array.
 
 ## Candidate submission
 Candidate's responses to each situation in an exam are arrayed as a list of key-value pairs for `best` and `worst` with an `ip` and a `timestamp` from the moment they submit their responses.
