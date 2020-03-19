@@ -8,7 +8,7 @@
 
 ## Attempt
 
-Each attempt is characterised by: candidateId, examId, questionNumber, timestamp, and efficacy (ie best and worst) correlating to a candidate submission option of A,B,C or D.
+Each attempt is characterised by: candidate-id, exam-id, question-number, timestamp, and efficacy (ie best and worst) correlating to a candidate submission option of A, B, C or D.
 
 ## Exam
 Exam (not questionnaire, test, etc). 
@@ -17,6 +17,7 @@ Eg
 ```js
 {
   title: "Zoo Keeper",
+  examId: "1"
   scenarios: [
     {
       situation: "q1_scenario_text",
@@ -46,7 +47,7 @@ Eg
 where x1, y1, x2 and y2 can take a value of 0, 1, 2 or 3 which correlates directly with the judgement options A, B, C or D.
 
 ## Scenarios
-An `exam` is made up from an array of scenarios, each containing a `situation` text, and an `judgements` array, and an ideal `best` response and an ideal `worst` response. 
+An `exam` is made up from an array of scenarios, each containing a `situation` text, and a `judgements` array, and an ideal `best` response and an ideal `worst` response. 
 
 eg
 ```js
@@ -67,10 +68,10 @@ scenarios: [
 ```
 
 ## Situation
-A `situation` is a string describing a realistic situation requiring judgement that appears within each scenario.
+A `situation` is a string describing a realistic situation requiring judgement that appears within each element of the scenarios array.
 
 ## Judgements
-The `judgements` are an array of four strings describing possible responses to a given situation, eg 
+The `judgements` comprise an array of four strings describing possible responses to a given situation, eg 
 ```js
 judgements: [
   "q1_opt_text_A",
@@ -81,16 +82,17 @@ judgements: [
 ```
 
 ## Rubric
-Authors prescribe ideal candidate responses in a `rubric` as `best: number` and/or `worst: number`, where best and worst can take a value of either 0, 1, 2 or 3 which correlate directly to the judgement option A, B, C or D. Eg
+Authors prescribe ideal candidate responses in a `rubric` as `best: number` and/or `worst: number` key-value pairs, eg
 ```js
 [{ best: number, worst: number }, ...]
 ```
-The index of each object in the `rubric` matches the index of the corresponding `scenario` in an exam. 
-Each individual `judgements` element can be either ideal best or ideal worst, but not both. 
-In the Rubric each scenario must identify an ideal best or an ideal worst judgement, but not necessarily both. 
+`best` and `worst` keys can hold a value of either 0, 1, 2 or 3 which correlate directly to the judgement option A, B, C or D.
+Any individual judgement option (A, B, C or D) may represent either an ideal best or an ideal worst option, but not both. 
+In the `rubric` array each element must identify an ideal best or an ideal worst judgement, but not necessarily both. 
+The index of each object in the `rubric` array matches the index of the corresponding `scenarios` array in an `exam`.
 
 ## Candidate submission
-Candidates responses to an exam's array of situations are arrayed as a list of key-value pairs for `best` and `worst` from an `ip` and given a `timestamp` from the moment of they submit their responses.
+Candidate's responses to each situation in an exam are arrayed as a list of key-value pairs for `best` and `worst` with an `ip` and a `timestamp` from the moment they submit their responses.
 eg
 ```js
 submission: [{ best: number, worst: number, timestamp: string, ip: string }, ...]
