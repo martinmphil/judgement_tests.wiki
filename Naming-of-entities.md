@@ -12,7 +12,7 @@ Each attempt is characterised by: candidateId, examId, questionNumber, timestamp
 
 ## Exam
 Exam (not questionnaire, test, etc). 
-Each exam has an examId and title, and contains an array of scenarios. 
+Each `exam` has an `examId` and `title`, and contains an array of `scenarios`. 
 
 ## Scenarios
 An `exam` is made up from a array of scenarios, each containing `situation` text, `optionText` array, ideal `best` response and and ideal `worst` response.
