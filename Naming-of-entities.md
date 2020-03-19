@@ -11,11 +11,11 @@
 Each attempt is characterised by: candidateId, examId, questionNumber, timestamp, and efficacy (ie best snf worst) correlating to a candidate submission of A,B,C or D.
 
 ## Exam
-Exam (not questionnaire, test, etc)
-Each exam has an examId and title.
+Exam (not questionnaire, test, etc). 
+Each exam has an examId and title, and contains an array of scenarios. 
 
 ## Scenarios
-An exam is made up from a array of scenarios, each containing `situation` text, `optionText` array, ideal `best` response and and ideal `worst` response.
+An `exam` is made up from a array of scenarios, each containing `situation` text, `optionText` array, ideal `best` response and and ideal `worst` response.
 
 ## Situation
 A `situation` is a string describing a realistic situation requiring judgement that appears within each scenario.
