@@ -18,7 +18,7 @@ Each exam has an examId and title.
 An exam is made up from a array of scenarios, each containing `situation` text, `optionText` array, ideal `best` response and and ideal `worst` response.
 
 ## Situation
-A `situation` is a string describing a realistic situation requiring judgement.
+A `situation` is a string describing a realistic situation requiring judgement that appears within each scenario.
 
 ## Option-text
 An `optionText` is an array containing four strings describing possible responses to a given situation, eg 
