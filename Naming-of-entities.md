@@ -15,7 +15,7 @@ Exam (not questionnaire, test, etc).
 Each `exam` has an `examId` and `title`, and contains an array of `scenarios`. 
 
 ## Scenarios
-An `exam` is made up from a array of scenarios, each containing `situation` text, `optionText` array, ideal `best` response and and ideal `worst` response.
+An `exam` is made up from a array of scenarios, each containing `situation` text, and `optionText` array, and an ideal `best` response and an ideal `worst` response.
 
 ## Situation
 A `situation` is a string describing a realistic situation requiring judgement that appears within each scenario.
