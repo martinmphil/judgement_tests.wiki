@@ -1,8 +1,8 @@
 ## Users:
 
-1. candidate - answers questions
-2. author - can write questions, see answers, reports etc
-3. assessor - - can see answers, reports etc
+1. candidate - submits responses
+2. author - can write scenarios
+3. assessor - - can see candidate submissions, reports etc.
 4. psychologist - eg Becky
 5. administrator
 
