@@ -6,10 +6,44 @@
 4. psychologist - eg Becky
 5. administrator
 
-## Others
+## Attempt
 
-Each attempt is characterised by: candidateId, examId, questionNumber, timestamp, and efficacy (ie best or worst) tallied to a candidateAnswer of A,B,C or D.
+Each attempt is characterised by: candidateId, examId, questionNumber, timestamp, and efficacy (ie best snf worst) correlating to a candidate submission of A,B,C or D.
 
-1. Exam (not questionnaire, test, etc)
-2. Question (not situation)
-3. Answer e.g. `{"best": 0, "worst": 1}`
+## Exam
+Exam (not questionnaire, test, etc)
+Each exam has an examId and title.
+
+## Scenarios
+An exam is made up from a array of scenarios, each containing `situation` text, `optionText` array, ideal `best` response and and ideal `worst` response.
+
+## Situation
+A `situation` is a string describing a realistic situation requiring judgement.
+
+## Option-text
+An `optionText` is an array containing four strings describing possible responses to a given situation, eg 
+```
+optionText: [
+  "q1_opt_text_A",
+  "q1_opt_text_B",
+  "q1_opt_text_C",
+  "q1_opt_text_D"
+]
+```
+
+## Rubric
+Authors prescribe ideal candidate responses in a `rubric` as `best: number` and/or `worst: number`, where best and worst can take the values 0, 1, 2, 3 which correlate directly to `optionText` A, B, C or D. Eg
+```
+[{ best: number, worst: number }, ...]
+```
+The index of each object in the `rubric` directly correlates to index of the corresponding `scenario` in an exam. 
+Each individual `optionText` element can be either ideal best or ideal worst, but not both. 
+In the Rubric each scenario must identify an ideal best or an ideal worst option, but not necessarily both. 
+
+## Candidate submission
+Candidates responses to an exam's array of situations are arrayed as a list of key-value pairs for `best` and `worst` from an `ip` and given a `timestamp` from the moment of they submit their responses.
+eg
+```
+submission: [{ best: number, worst: number, timestamp: string, ip: string }, ...]
+```
+
