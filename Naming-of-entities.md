@@ -43,16 +43,35 @@ Eg
   ]
 }
 ```
+where x1, y1, x2 and y2 can take the values 0, 1, 2 or 3 correlate directly to `optionText` A, B, C or D.
 
 ## Scenarios
-An `exam` is made up from a array of scenarios, each containing `situation` text, and `optionText` array, and an ideal `best` response and an ideal `worst` response.
+An `exam` is made up from an array of scenarios, each containing a `situation` text, and an `optionText` array, and an ideal `best` response and an ideal `worst` response. 
+
+eg
+```js
+scenarios: [
+  {
+    situation: "q1_scenario_text",
+    optionText: [
+      "q1_opt_text_A",
+      "q1_opt_text_B",
+      "q1_opt_text_C",
+      "q1_opt_text_D"
+    ],
+    best: x1, 
+    worst: y1,
+  },
+  ...
+]
+```
 
 ## Situation
 A `situation` is a string describing a realistic situation requiring judgement that appears within each scenario.
 
 ## Option-text
 An `optionText` is an array containing four strings describing possible responses to a given situation, eg 
-```
+```js
 optionText: [
   "q1_opt_text_A",
   "q1_opt_text_B",
@@ -62,8 +81,8 @@ optionText: [
 ```
 
 ## Rubric
-Authors prescribe ideal candidate responses in a `rubric` as `best: number` and/or `worst: number`, where best and worst can take the values 0, 1, 2, 3 which correlate directly to `optionText` A, B, C or D. Eg
-```
+Authors prescribe ideal candidate responses in a `rubric` as `best: number` and/or `worst: number`, where best and worst can take the values 0, 1, 2 or 3 which correlate directly to `optionText` A, B, C or D. Eg
+```js
 [{ best: number, worst: number }, ...]
 ```
 The index of each object in the `rubric` directly correlates to index of the corresponding `scenario` in an exam. 
@@ -73,7 +92,7 @@ In the Rubric each scenario must identify an ideal best or an ideal worst option
 ## Candidate submission
 Candidates responses to an exam's array of situations are arrayed as a list of key-value pairs for `best` and `worst` from an `ip` and given a `timestamp` from the moment of they submit their responses.
 eg
-```
+```js
 submission: [{ best: number, worst: number, timestamp: string, ip: string }, ...]
 ```
 
