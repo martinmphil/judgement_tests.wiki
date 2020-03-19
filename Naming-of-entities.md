@@ -13,6 +13,36 @@ Each attempt is characterised by: candidateId, examId, questionNumber, timestamp
 ## Exam
 Exam (not questionnaire, test, etc). 
 Each `exam` has an `examId` and `title`, and contains an array of `scenarios`. 
+Eg
+```js
+{
+  title: "Zoo Keeper",
+  scenarios: [
+    {
+      situation: "q1_scenario_text",
+      optionText: [
+        "q1_opt_text_A",
+        "q1_opt_text_B",
+        "q1_opt_text_C",
+        "q1_opt_text_D"
+      ],
+      best: x1, 
+      worst: y1,
+    },
+    {
+      situation: "q2_scenario_text",
+      optionText: [
+        "q2_opt_text_A",
+        "q2_opt_text_B",
+        "q2_opt_text_C",
+        "q2_opt_text_D"
+      ],
+      best: x2, 
+      worst: y2
+    }
+  ]
+}
+```
 
 ## Scenarios
 An `exam` is made up from a array of scenarios, each containing `situation` text, and `optionText` array, and an ideal `best` response and an ideal `worst` response.
