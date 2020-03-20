@@ -91,10 +91,10 @@ Any individual judgement option (A, B, C or D) may represent either an ideal bes
 In the `rubric` array each element must identify an ideal best or an ideal worst judgement, but not necessarily both. 
 The index of each object in the `rubric` array matches the corresponding index of the appropriate `situation` in the `scenarios` array.
 
-## Candidate submission
+## submissions
 Candidate's responses to each situation in an exam are arrayed as a list of key-value pairs for `best` and `worst` with an `ip` and a `timestamp` from the moment they submit their responses.
 eg
 ```js
-submission: [{ best: number, worst: number, timestamp: string, ip: string }, ...]
+submissions: [{ best: number, worst: number, timestamp: string, ip: string }, ...]
 ```
 
