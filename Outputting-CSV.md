@@ -1,5 +1,5 @@
 ## Comma Separated Values
-Supplying SJT output as `.csv` file
+Supply SJT output as `.csv` file.
 
 Five possible candidate results from each scenario option:
 
