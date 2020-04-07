@@ -9,5 +9,5 @@ Module ConfigAssessor.tsx
 import backend
 import Auth
 
-export fn(base_url=backed, path, verb='GET', JWT=Auth) {return fetch}
+export fn(base_url=backend, path, verb='GET', JWT=Auth) {return fetch}
 ```
