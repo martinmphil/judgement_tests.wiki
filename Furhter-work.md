@@ -5,7 +5,7 @@ As a trade off, this approach might require momentarily dropping the screen into
 
 ## Author app
 Module ConfigAssessor.tsx
-```js
+```
 import backend
 import Auth
 
